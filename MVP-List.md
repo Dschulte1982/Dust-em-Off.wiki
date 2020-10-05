@@ -10,7 +10,7 @@
 ## Create/Modify/Delete Collection (2 Days)
 * Users can create a collection, add items to that collection, edit the information of existing collection pieces, and delete specific items or the entire collection itself.
 
-## Category Gallery Page
+## Category Gallery Page (2 Days)
 * This feature will display a generated list of matching category credentials upon user search. Each item is a part of a specific collection and allows users to view that item or the owner's profile page.
 
 ## Category Search (2 Days)
