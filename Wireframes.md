@@ -11,6 +11,8 @@
 
 ![02-Category-Gallery](https://user-images.githubusercontent.com/65473402/95145213-8b7cc780-072f-11eb-9fd4-e0888130c281.png)
 
+<br>
+<br>
 
 ## Item Details Page
 
